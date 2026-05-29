@@ -1,0 +1,12 @@
+name: EasyNginx
+website_url: https://easynginx.akshatmehta.com
+source_code_url: https://github.com/nerkoux/EasyNGINX
+description: Friendly nginx setup and virtual host manager. One installer, one easynginx CLI for sites, SSL via Let's Encrypt, security audits, backups, atomic updates with rollback and multi-server deploys across Ubuntu, Debian, Fedora, RHEL and Arch.
+licenses:
+  - MIT
+platforms:
+  - Python
+  - Shell
+tags:
+  - Self-hosting Solutions
+  - Web Servers
